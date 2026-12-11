@@ -3,7 +3,7 @@
 
 package:
   name: r-jsonify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 137a1e527a9cd24e646f9ce76a999aeef7753e7b90c0167adbdd737048d90e46
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
